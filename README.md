@@ -106,7 +106,7 @@ CS4V48---GENAI-AND-LLM-Lab/
 Clone the repository:
 
 ```bash
-git clone https://github.com/deepa032/CS4V48---GENAI-AND-LLM-Lab.git
+git clone https://github.com/abinashCSEq/CS4V48---GENAI-AND-LLM-Lab.git
 ```
 
 Move into the project directory:
@@ -183,7 +183,7 @@ You can add screenshots of:
 
 # 👩‍💻 Author
 
-**Deepa Chaudhary**
+**Abinash Yadav**
 
 Bachelor of Engineering (Computer Science and Engineering)
 
